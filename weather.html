@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="weather.css">
+</head>
+<body class="light">
+
+<nav class="navbar">
+  <h2>🌦 Weather App</h2>
+  <div>
+    <button onclick="toggleTheme()">🌙</button>
+    <a href="index.html" class="home-btn">Home</a>
+  </div>
+</nav>
+
+<header>
+  <h1>Indian Weather Forecast</h1>
+  <p>Live weather with 5-day forecast</p>
+</header>
+
+<main class="container">
+
+  <div class="search-box">
+    <input type="text" id="city" placeholder="Enter Indian City">
+    <button onclick="getWeather()">Search</button>
+    <button class="loc-btn" onclick="getLocation()">📍 Use My Location</button>
+  </div>
+
+  <div id="weatherCard" class="weather-card hidden">
+    <h2 id="location"></h2>
+    <img id="icon" class="icon">
+    <div class="temp"><span id="temperature"></span>°C</div>
+    <p id="condition"></p>
+
+    <div class="details">
+      <div><span>Feels Like</span><p id="feels"></p></div>
+      <div><span>Humidity</span><p id="humidity"></p></div>
+      <div><span>Wind</span><p id="wind"></p></div>
+    </div>
+  </div>
+
+  <div id="forecast" class="forecast hidden"></div>
+
+</main>
+
+<script src="weather.js"></script>
+</body>
+</html>

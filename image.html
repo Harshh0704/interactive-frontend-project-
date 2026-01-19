@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced Image Carousel</title>
+  <link rel="stylesheet" href="image.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h2>📸 Image Carousel</h2>
+    <a href="index.html">🏠 Home</a>
+  </nav>
+
+  <section class="carousel-wrapper">
+    <button class="nav-btn" id="prevBtn">❮</button>
+
+    <!-- NEW wrapper -->
+    <div class="carousel">
+      <span id="counter" class="counter">1 / 4</span>
+      <span id="caption" class="caption">Beautiful Landscape</span>
+      <img id="carouselImage" src="images/img1.jpg" alt="carousel image">
+    </div>
+
+    <button class="nav-btn" id="nextBtn">❯</button>
+  </section>
+
+  <div class="dots" id="dots"></div>
+
+  <footer>
+    Image Carousel 
+  </footer>
+
+  <script src="image.js"></script>
+</body>
+</html>

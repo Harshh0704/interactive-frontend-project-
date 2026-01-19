@@ -1,0 +1,161 @@
+/* ---------- Global Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ---------- Body ---------- */
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  color: white;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.navbar a {
+  color: #00d9ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ---------- Carousel Wrapper ---------- */
+.carousel-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 80px;
+  gap: 30px;
+}
+
+/* ---------- Carousel Image ---------- */
+#carouselImage {
+  width: 500px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 3px solid #00d9ff;
+  background: #000;
+  animation: fade 0.7s ease-in-out;
+}
+
+/* Fade animation */
+@keyframes fade {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+/* ---------- Buttons ---------- */
+.nav-btn {
+  font-size: 30px;
+  padding: 12px 18px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background: #00d9ff;
+  color: #000;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: #fff;
+  transform: scale(1.1);
+}
+
+/* ---------- Dots ---------- */
+.dots {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+  gap: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #6b7280;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #00d9ff;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 25px;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  margin-top: 60px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+  #carouselImage {
+    width: 90%;
+    height: 220px;
+  }
+}
+/* ---------- Carousel Container ---------- */
+.carousel {
+  position: relative;
+  padding: 18px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 30px rgba(0, 217, 255, 0.35);
+  animation: glow 3s infinite alternate;
+}
+
+/* Glow animation */
+@keyframes glow {
+  from { box-shadow: 0 0 25px rgba(0,217,255,0.25); }
+  to { box-shadow: 0 0 45px rgba(0,217,255,0.6); }
+}
+
+/* Image zoom on hover */
+#carouselImage {
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+.carousel:hover #carouselImage {
+  transform: scale(1.05);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+}
+
+/* Caption */
+.caption {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0,0,0,0.6);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  color: #00d9ff;
+}
+
+/* Counter */
+.counter {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: rgba(0,0,0,0.6);
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  color: #fff;
+}
+
